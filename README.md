@@ -1,0 +1,1 @@
+# studio2_unityIgnore
